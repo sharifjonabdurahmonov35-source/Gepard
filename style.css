@@ -1,0 +1,148 @@
+body{
+    background: rgb(28, 8, 76);
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  
+}
+nav{
+    height: 70px;
+    background:rgb(28, 8, 76) ;
+    display: flex;
+    justify-content: space-around ;
+    align-items: center;
+
+
+}
+nav ul{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    list-style: none;
+}
+nav ul li a{
+    color: rgb(255, 252, 252);
+    font-family: sans-serif;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: 600;
+    }
+    nav button h1{
+        background : blue;
+    }
+      .selection {
+            height: 70px;
+    background:rgb(28, 8, 76) ;
+    display: flex;
+    justify-content: space-around ;
+    align-items: center;
+    
+    }
+    .selection {
+        text-align: center;
+       
+    }
+  .selection ul  {
+     
+    align-items: center;
+    margin-top:40px  ;
+    gap: 20px;
+    list-style: none;
+    
+ 
+   
+  }
+  .selection ul h1{
+    color: rgb(255, 252, 252);
+    font-family: sans-serif;
+    text-decoration: none;
+    font-size: 100px;
+    font-weight: 600;
+    
+  }
+    .selection ul h3{
+    color: rgb(255, 252, 252);
+    font-family: sans-serif;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: 600;
+  }
+  
+.footer{
+     width: 90%;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 30px;
+}
+.footer{
+    width: 1000px;
+    height: 200px;
+    max-width: 1000px;
+    max-height: 200px;
+
+}
+.footer h2{
+      color:#838383;
+    font-family: sans-serif;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: 600;
+    transition: 900;
+
+}
+
+.select{
+     width: 90%;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 30px;
+}
+.selcet{
+    width: 1000px;
+    height: 200px;
+    max-width: 1000px;
+    max-height: 200px;
+
+}
+.select h2{
+      color:#838383;
+    font-family: sans-serif;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: 600;
+    transition: 900;
+
+}
+
+.pick{
+    margin-top: 10px;
+    color: gray;
+}
+.pick:hover{
+    transform: scale(1.05);
+}
+.pick{
+    background: #f5f5f5;
+    border-radius: 20px;
+    padding: 20px;
+    text-align: left;
+    transition: 0.3s;
+}
+
+
+
+.pick img{
+    width: 100%;
+}
+  
+  
+ 
+   
+  
+   
+  
+    
